@@ -1,0 +1,500 @@
+.figma-design-id-card-2025-final-jpg,
+.figma-design-id-card-2025-final-jpg * {
+  box-sizing: border-box;
+}
+
+.figma-design-id-card-2025-final-jpg {
+  background: rgba(0, 0, 0, 0);
+  height: 1071px;
+  position: relative;
+  overflow: hidden;
+}
+
+.root {
+  background: #ffffff;
+  height: 1071px;
+  position: absolute;
+  right: 0px;
+  left: 0px;
+  top: 0px;
+}
+
+.groups {
+  background: rgba(0, 0, 0, 0);
+  height: 1071px;
+  position: absolute;
+  right: 0px;
+  left: 0px;
+  top: 0px;
+}
+
+.image {
+  width: 647px;
+  height: 3px;
+  position: absolute;
+  right: 739px;
+  bottom: 38px;
+  object-fit: cover;
+}
+
+.groups2 {
+  background: rgba(0, 0, 0, 0);
+  width: 654px;
+  height: 42px;
+  position: absolute;
+  right: 735px;
+  bottom: 37px;
+}
+
+.groups3 {
+  background: rgba(0, 0, 0, 0);
+  width: 649px;
+  height: 39px;
+  position: absolute;
+  right: 17px;
+  bottom: 40px;
+}
+
+.background {
+  width: 635px;
+  height: 36px;
+  position: absolute;
+  right: 21px;
+  bottom: 39px;
+  object-fit: cover;
+}
+
+.background2 {
+  background: #135eac;
+  border-style: solid;
+  border-color: #1f61a0;
+  border-width: 1px;
+  width: 634px;
+  height: 33px;
+  position: absolute;
+  right: 743px;
+  bottom: 40px;
+}
+
+.groups4 {
+  background: rgba(0, 0, 0, 0);
+  width: 639px;
+  height: 945px;
+  position: absolute;
+  right: 21px;
+  bottom: 78px;
+}
+
+.background3 {
+  width: 639px;
+  height: 945px;
+  position: absolute;
+  right: 0px;
+  bottom: 0px;
+  object-fit: cover;
+}
+
+.groups5 {
+  background: rgba(0, 0, 0, 0);
+  width: 636px;
+  height: 832px;
+  position: absolute;
+  right: 0px;
+  bottom: 25px;
+}
+
+.tel-912066026777 {
+  color: #3b3b3b;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  right: 350px;
+  bottom: 72px;
+  width: 235px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.if-found-please {
+  color: #323232;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 23px;
+  line-height: 28.27px;
+  font-weight: 400;
+  position: absolute;
+  right: 95px;
+  bottom: 128px;
+  width: 490px;
+  height: 148px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.background4 {
+  width: 533px;
+  height: 2px;
+  position: absolute;
+  right: 52px;
+  bottom: 304px;
+  object-fit: cover;
+}
+
+._4-this-id-card {
+  color: #313131;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 22px;
+  line-height: 28.56px;
+  font-weight: 400;
+  position: absolute;
+  right: 85px;
+  bottom: 329px;
+  width: 500px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+._3-this-id-card {
+  color: #444444;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 24px;
+  line-height: 28.81px;
+  font-weight: 400;
+  position: absolute;
+  right: 55px;
+  bottom: 444px;
+  width: 530px;
+  height: 118px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+._2-loss-or-theft {
+  color: #2f2f2f;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 23px;
+  line-height: 27.75px;
+  font-weight: 400;
+  position: absolute;
+  right: 112px;
+  bottom: 587px;
+  width: 472px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+._4-this-id-card2 {
+  color: #3b3b3b;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 22px;
+  line-height: 28.75px;
+  font-weight: 400;
+  position: absolute;
+  right: 142px;
+  bottom: 701px;
+  width: 443px;
+  height: 61px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.groups6 {
+  background: rgba(0, 0, 0, 0);
+  width: 622px;
+  height: 50px;
+  position: absolute;
+  right: 2px;
+  bottom: 777px;
+}
+
+.sr-no {
+  color: #383838;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 25px;
+  font-weight: 400;
+  position: absolute;
+  right: 256px;
+  bottom: 11px;
+  width: 72px;
+  height: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.instructions {
+  color: #2a2a2a;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  position: absolute;
+  right: 413px;
+  bottom: 11px;
+  width: 168px;
+  height: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.groups7 {
+  background: rgba(0, 0, 0, 0);
+  width: 647px;
+  height: 956px;
+  position: absolute;
+  right: 730px;
+  bottom: 75px;
+}
+
+.background5 {
+  width: 644px;
+  height: 956px;
+  position: absolute;
+  right: 12px;
+  bottom: -2px;
+  object-fit: cover;
+}
+
+.image2 {
+  width: 138px;
+  height: 45px;
+  position: absolute;
+  right: 95px;
+  bottom: 70px;
+  object-fit: cover;
+}
+
+.background6 {
+  width: 4px;
+  height: 17px;
+  position: absolute;
+  right: 417px;
+  bottom: 161px;
+  object-fit: cover;
+}
+
+.background7 {
+  width: 4px;
+  height: 16px;
+  position: absolute;
+  right: 417px;
+  bottom: 217px;
+  object-fit: cover;
+}
+
+.groups8 {
+  background: rgba(0, 0, 0, 0);
+  width: 330px;
+  height: 381px;
+  position: absolute;
+  right: 165px;
+  bottom: 267px;
+}
+
+.image3 {
+  width: 325px;
+  height: 379px;
+  position: absolute;
+  right: 3px;
+  bottom: -1px;
+  object-fit: cover;
+}
+
+.groups9 {
+  background: rgba(0, 0, 0, 0);
+  width: 331px;
+  height: 214px;
+  position: absolute;
+  right: 159px;
+  bottom: 664px;
+}
+
+.image4 {
+  width: 464px;
+  height: 199px;
+  position: absolute;
+  right: -58px;
+  bottom: 6px;
+  object-fit: cover;
+}
+
+.authorised-signa {
+  color: #393939;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 23px;
+  font-weight: 400;
+  position: absolute;
+  right: 43px;
+  bottom: 30px;
+  width: 239px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* Blood group row aligned to reference */
+.blood-row {
+  position: absolute;
+  right: 348px;
+  bottom: 98px;
+  display: flex;
+  align-items: center;
+  height: 38px;
+  gap: 11px;
+}
+
+.b-ve {
+  color: #1f1f1f;
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 23px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  white-space: nowrap;
+}
+
+.blood-group {
+  color: #1f1f1f;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  white-space: nowrap;
+}
+
+.blood-group::after {
+  content: ":";
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1f1f1f;
+  margin-left: 11px;
+  margin-right: 4px;
+}
+
+._107589 {
+  color: #323232;
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 25px;
+  font-weight: 500;
+  position: absolute;
+  right: 310px;
+  bottom: 156px;
+  width: 92px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.emp-no {
+  color: #202020;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  position: absolute;
+  right: 516px;
+  bottom: 158px;
+  width: 107px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.sangram-kishor-p {
+  color: #2d2d2d;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 25px;
+  font-weight: 400;
+  position: absolute;
+  right: 153px;
+  bottom: 208px;
+  width: 250px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.name {
+  color: #212121;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  position: absolute;
+  right: 544px;
+  bottom: 211px;
+  width: 79px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.figma-design-id-card-2025-final-jpg {
+  width: 1377px;
+  margin: 0 auto;
+}
+
+@media print {
+  @page {
+    margin: 0;
+  }
+
+  html,
+  body {
+    height: auto;
+  }
+
+  body {
+    display: block;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background: none;
+  }
+
+  .figma-design-id-card-2025-final-jpg {
+    width: 1377px;
+    margin: 0 auto;
+  }
+}
